@@ -1,0 +1,19 @@
+<template>
+    <div class="calculator">
+        <div class="display">
+            <span class="display-text">{display}</span>
+        </div>
+        <div class="buttons-grid">
+            <template for:each={buttons} for:item="button">
+                <button 
+                    key={button.label}
+                    class={button.class}
+                    data-label={button.label}
+                    onclick={handleButtonClick}
+                >
+                    {button.label}
+                </button>
+            </template>
+        </div>
+    </div>
+</template>

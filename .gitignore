@@ -1,0 +1,11 @@
+# Salesforce CLI
+.sf/
+.sfdx/
+
+# Local development
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,140 @@
+.calculator {
+    background-color: #1c1c1e;
+    border-radius: 20px;
+    padding: 15px;
+    width: 400px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.display {
+    background-color: #000;
+    color: #fff;
+    font-size: 24px;
+    font-weight: 300;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    min-height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.display-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+button {
+    border: none;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 400;
+    height: 30px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: scale(0.95);
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+.btn-number {
+    background-color: #a6a6a6;
+    color: #000;
+}
+
+.btn-operator {
+    background-color: #ff9500;
+    color: #fff;
+}
+
+.btn-function {
+    background-color: #a6a6a6;
+    color: #000;
+}
+
+.btn-zero {
+    grid-column: span 2;
+}
+
+/* Special styling for different button types */
+.btn-advanced {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 9px;
+}
+
+.btn-memory {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-trig {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-bitwise {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-hex {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 9px;
+}
+
+.btn-power {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-root {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-log {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-constant {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-shift {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
+
+.btn-rotate {
+    background-color: #4a4a4a;
+    color: #fff;
+    font-size: 8px;
+}
