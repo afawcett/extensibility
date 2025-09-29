@@ -1,7 +1,7 @@
 Building Beyond What You Know: Apex Extensibility
 =================================================
 
-Sample code for [blog]().
+Sample code for [blog](https://andyinthecloud.com/).
 
 Includes helper library to discover Apex Interface implementaitons and Actions.
 
